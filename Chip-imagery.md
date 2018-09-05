@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/robertd-sifive/robertd-sifive.github.io/master/images//zoomed_in_chip.jpeg)
-<br \>
 <img src="https://raw.githubusercontent.com/robertd-sifive/robertd-sifive.github.io/master/images//2017_09_Wafer_Level_Optics_Manufacturing.jpg" width="90%"/>
-<br \>
 <img src="https://raw.githubusercontent.com/robertd-sifive/robertd-sifive.github.io/master/images//chp2.gif" width="30%"/>
 <img src="https://raw.githubusercontent.com/robertd-sifive/robertd-sifive.github.io/master/images//ic4.gif" width="30%"/>
 <!--![](file:///home/rdangelo/src/robertd-sifive/presentations/ueno/images/tumblr_oc6m5xG3NW1txeruoo2_r1_500.gif)-->
